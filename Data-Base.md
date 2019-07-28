@@ -3,15 +3,15 @@
 Ее колонки:
 
 * id
-* date
-* shipper
- reference
-* contid
-* tare
-* sealid
-* location
-* operator
-* notes
+* date - автоматически считывается
+* shipper - заполняется
+ reference - заполняется
+* contid - заполняется
+* tare - заполняется
+* sealid - заполняется
+* location - заполняется
+* operator - заполняется
+* notes - заполняется
 
 Функции:
 * onUbgrade - как я понял занести изменения в файл
